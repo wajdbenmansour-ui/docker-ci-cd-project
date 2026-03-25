@@ -1,0 +1,12 @@
+{
+  "name": "docker-ci-cd-app",
+  "version": "1.0.0",
+  "description": "Simple Express Docker CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
